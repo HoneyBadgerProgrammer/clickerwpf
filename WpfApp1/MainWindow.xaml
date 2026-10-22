@@ -1,0 +1,45 @@
+﻿<Window x:Class="WpfApp1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="MainWindow" Height="450" Width="800">
+    <Window.Foreground>
+        <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+            <GradientStop Color="Black"/>
+            <GradientStop Color="White" Offset="1"/>
+        </LinearGradientBrush>
+    </Window.Foreground>
+    <Window.Background>
+        <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+            <GradientStop Color="Black"/>
+            <GradientStop Color="#FFDEEA10" Offset="1"/>
+        </LinearGradientBrush>
+    </Window.Background>
+    <Grid>
+        <Grid.Background>
+            <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                <GradientStop Color="Black"/>
+                <GradientStop Color="#FFE26464" Offset="1"/>
+            </LinearGradientBrush>
+        </Grid.Background>
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+
+            <!-- Główny przycisk do klikania -->
+            <Button x:Name="IncrementBtn" Content="Dodaj" Padding="10,5" Margin="0,0,0,20" Click="IncrementBtn_Click">
+            </Button>
+
+            <!-- Przyciski-Ulepszenia (Kupowanie) -->
+            <Button x:Name="IncrementBtn2" Content="Kup 'Dodaj 5' (Koszt: 10)" Margin="0,0,0,10" Click="IncrementBtn_Click5" IsEnabled="false">
+            </Button>
+            <Button x:Name="IncrementBtn3" Content="Kup 'Dodaj 10' (Koszt: 50)" Margin="0,0,0,10" Click="IncrementBtn_Click10" IsEnabled="false">
+            </Button>
+            <Button x:Name="IncrementBtn4" Content="Kup 'Dodaj 50' (Koszt: 200)" Margin="0,0,0,10" Click="IncrementBtn_Click50" IsEnabled="false">
+            </Button>
+            <Button x:Name="PowerBtn" Content="Kup 'Potęguj' (Koszt: 1000)" Margin="0,0,0,20" Click="PowerBtn_Click" IsEnabled="false">
+            </Button>
+
+            <!-- Wyświetlacz licznika -->
+            <TextBlock x:Name="CounterBlock" FontSize="24" FontWeight="Bold" Text="0" TextAlignment="Center" Foreground="White">
+            </TextBlock>
+        </StackPanel>
+    </Grid>
+</Window>
